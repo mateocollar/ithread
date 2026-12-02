@@ -10,3 +10,5 @@ extern func ithread_mutex_init(mutex: ithread_mutex_t*) -> int;
 extern func ithread_mutex_lock(mutex: ithread_mutex_t*) -> int;
 extern func ithread_mutex_unlock(mutex: ithread_mutex_t*) -> int;
 extern func ithread_mutex_destroy(mutex: ithread_mutex_t*) -> int;
+
+extern func ithread_get_int(arg: void*) -> int;

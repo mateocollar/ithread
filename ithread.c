@@ -120,3 +120,10 @@ ithread_mutex_destroy(ithread_mutex_t *mutex)
 	return pthread_mutex_destroy(mutex);
 #endif
 }
+
+/* auxiliar */
+int
+ithread_get_int(void *arg)
+{
+	return *(int*)arg;
+}
