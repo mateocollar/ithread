@@ -1,0 +1,12 @@
+#pragma once
+
+typedef void *ithread_t;
+typedef void *ithread_mutex_t;
+
+extern func ithread_create(thread: ithread_t*, func_ptr: void*, arg: void*) -> int;
+extern func ithread_join(thread: ithread_t) -> int;
+
+extern func ithread_mutex_init(mutex: ithread_mutex_t*) -> int;
+extern func ithread_mutex_lock(mutex: ithread_mutex_t*) -> int;
+extern func ithread_mutex_unlock(mutex: ithread_mutex_t*) -> int;
+extern func ithread_mutex_destroy(mutex: ithread_mutex_t*) -> int;
